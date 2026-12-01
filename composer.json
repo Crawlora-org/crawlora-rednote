@@ -1,6 +1,6 @@
 {
   "name": "crawlora/rednote",
-  "description": "Crawlora RedNote API client with 4 endpoints for public explore feeds, note details, comments, and search suggestions",
+  "description": "PHP client for Crawlora's hosted RedNote API. Access public explore feeds, note details, comments, and search suggestions.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -39,6 +39,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=rednote-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-rednote",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=rednote-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-rednote/blob/main/php/README.md"
   }
 }

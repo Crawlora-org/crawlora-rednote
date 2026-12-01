@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-rednote"
 version = "0.1.0"
-description = "Crawlora RedNote API client with 4 endpoints for public explore feeds, note details, comments, and search suggestions"
+description = "Python client for Crawlora's hosted RedNote API. Access public explore feeds, note details, comments, and search suggestions."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "rednote", "rednote-api", "rednote-scraper", "rednote-data", "rednote-public-explore-feeds", "rednote-note-details", "rednote-comments", "rednote-search-suggestions"]
 requires-python = ">=3.10"
