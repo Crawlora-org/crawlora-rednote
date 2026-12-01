@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-rednote"
   spec.version = Crawlora::Rednote::VERSION
   spec.summary = "RedNote API client for Crawlora (4 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted RedNote API. Covers public explore feeds, note details, comments, and search suggestions across 4 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted RedNote API. Access public explore feeds, note details, comments, and search suggestions. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
